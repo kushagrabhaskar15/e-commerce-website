@@ -1,0 +1,22 @@
+export const items = [
+    {
+        image:"",
+        path:""
+    },
+    {
+        image:"",
+        path:""
+    },
+    {
+        image:"",
+        path:""
+    },
+    {
+        image:"",
+        path:""
+    },
+    {
+        image:"",
+        path:""
+    },
+];
